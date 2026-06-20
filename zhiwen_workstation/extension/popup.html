@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>智文公文助手</title>
+<style>
+  body { width: 320px; margin: 0; padding: 16px; font-family: system-ui, -apple-system, "Microsoft YaHei", sans-serif; background: #f8fafc; color: #0f172a; }
+  .header { display: flex; align-items: center; gap: 10px; padding-bottom: 12px; border-bottom: 1px solid #e2e8f0; }
+  .logo { width: 32px; height: 32px; border-radius: 8px; background: linear-gradient(135deg, #1e3a8a, #2563eb); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: bold; }
+  .title { font-size: 15px; font-weight: 700; }
+  .subtitle { font-size: 11px; color: #64748b; }
+  .status { margin: 12px 0; padding: 10px; border-radius: 8px; font-size: 12px; display: flex; align-items: center; gap: 8px; }
+  .status.ok { background: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0; }
+  .status.err { background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; }
+  .section { margin-top: 14px; }
+  .section-title { font-size: 12px; font-weight: 600; color: #334155; margin-bottom: 8px; }
+  .btn { width: 100%; padding: 10px; margin: 4px 0; border: none; border-radius: 8px; font-size: 13px; font-weight: 500; cursor: pointer; transition: all 0.15s; }
+  .btn-primary { background: #2563eb; color: white; }
+  .btn-primary:hover { background: #1d4ed8; }
+  .btn-secondary { background: white; color: #1e293b; border: 1px solid #cbd5e1; }
+  .btn-secondary:hover { background: #f1f5f9; }
+  .hint { margin-top: 14px; padding: 10px; background: #f1f5f9; border-radius: 8px; font-size: 11px; color: #475569; line-height: 1.6; }
+  .footer { margin-top: 14px; padding-top: 10px; border-top: 1px solid #e2e8f0; text-align: center; font-size: 10px; color: #94a3b8; }
+</style>
+</head>
+<body>
+  <div class="header">
+    <div class="logo">智</div>
+    <div>
+      <div class="title">智文公文助手</div>
+      <div class="subtitle">网页素材 · 一键采集</div>
+    </div>
+  </div>
+
+  <div id="status" class="status err">
+    <span>⏳</span><span>正在检测桌面应用连接...</span>
+  </div>
+
+  <div class="section">
+    <div class="section-title">📦 快速采集</div>
+    <button id="btn-page" class="btn btn-primary">📄 采集整个页面</button>
+    <button id="btn-selection" class="btn btn-secondary">✂️  采集选中内容</button>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🎯 使用方式</div>
+    <div class="hint">
+      • 复制页面内容后，在智文工作台粘贴即可自动清洗<br>
+      • 选中文字 → 右键菜单 →「采集选中内容到智文工作台」<br>
+      • 选中文字后点击浮动按钮「📄 采集到智文」<br>
+      • 数据全程本地存储，安全可靠
+    </div>
+  </div>
+
+  <div class="footer">智文公文工作台 v1.0 · 扩展程序</div>
+
+<script src="popup.js"></script>
+</body>
+</html>
