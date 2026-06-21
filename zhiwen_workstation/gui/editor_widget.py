@@ -5,10 +5,10 @@ from PySide6.QtWidgets import (
     QDockWidget, QListWidget, QListWidgetItem, QTableWidget, QTableWidgetItem,
     QHeaderView,
 )
-from PySide6.QtCore import Qt, Signal, QUrl, QSize
+from PySide6.QtCore import Qt, Signal, QUrl, QSize, QObject
 from PySide6.QtGui import (
     QAction, QIcon, QFont, QTextCursor, QTextCharFormat, QTextDocument,
-    QTextBlockFormat, QPalette, QBrush, QColor, QKeySequence, QShortcut, QClipboard,
+    QTextBlockFormat, QTextFormat, QPalette, QBrush, QColor, QKeySequence, QShortcut, QClipboard,
 )
 from typing import Optional, Dict, Any, List
 import re
