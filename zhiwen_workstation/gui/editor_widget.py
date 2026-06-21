@@ -5,7 +5,7 @@ from PySide6.QtWidgets import (
     QDockWidget, QListWidget, QListWidgetItem, QTableWidget, QTableWidgetItem,
     QHeaderView,
 )
-from PySide6.QtCore import Qt, Signal, QUrl, QSize, QObject
+from PySide6.QtCore import Qt, Signal, QUrl, QSize, QObject, QEvent
 from PySide6.QtGui import (
     QAction, QIcon, QFont, QTextCursor, QTextCharFormat, QTextDocument,
     QTextBlockFormat, QTextFormat, QPalette, QBrush, QColor, QKeySequence, QShortcut, QClipboard,
@@ -239,7 +239,7 @@ class RichTextEditor(QWidget):
                 self.callback = callback
 
             def eventFilter(self, obj, event):
-                if event.type() == event.Paste:
+                if event.type() == QEvent.Paste:
                     clipboard = QApplication.clipboard()
                     mime = clipboard.mimeData()
                     if mime.hasHtml():
